@@ -35,7 +35,7 @@ panic-probe = { version = "1.0", features = ["print-defmt"] }
 
 # project dependencies
 debouncr = { version = "0.2.2" }
-rand = { version = "0.9.2", features = ["small_rng"], default-features = false }
+rand = { version = "0.9.3", features = ["small_rng"], default-features = false }
 rand_core = { version = "0.9.3", default-features = false }
 
 # bluetooth
